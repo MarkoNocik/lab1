@@ -1,16 +1,8 @@
-# lab1
 
-A new Flutter project.
+<img width="291" height="644" alt="Mis-slika1" src="https://github.com/user-attachments/assets/50fb1ebd-9583-4e22-b294-d57b80d8f80b" />
 
-## Getting Started
+<img width="291" height="644" alt="Mis - slika2" src="https://github.com/user-attachments/assets/3e25c324-b21a-42c7-a320-e34da9565f01" />
 
-This project is a starting point for a Flutter application.
+<img width="291" height="644" alt="Mis - slika3" src="https://github.com/user-attachments/assets/219e5566-081a-46a0-8cca-26dc0ff16472" />
 
-A few resources to get you started if this is your first Flutter project:
-
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+<img width="291" height="644" alt="Mis - slika4" src="https://github.com/user-attachments/assets/7232d513-8b0a-4e6d-a2e0-261c426248bc" />
